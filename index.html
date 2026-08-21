@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link rel="stylesheet" href="./style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        />
+        <title>Mohamed Ibrahim - Portfolio</title>
+    </head>
+
+    <body>
+        <header>
+            <a href="#" class="logo" data-aos="zoom-in" data-aos-duration="1500"
+                >Mohamed</a
+            >
+            <nav
+                data-aos="fade-down"
+                data-aos-duration="1500"
+                data-aos-delay="300"
+            >
+                <a href="#top" class="active">Home</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About Me</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <section class="home" id="top">
+            <div class="home-img" data-aos="zoom-in" data-aos-duration="1500">
+                <img
+                    src="./img/a7860cbbf06f03f750d6d14f3825946b.jpg"
+                    alt="Profile Image"
+                />
+            </div>
+            <div class="home-content">
+                <h1
+                    data-aos="fade-left"
+                    data-aos-duration="1500"
+                    data-aos-delay="700"
+                >
+                    Hi, I'm <span>Mohamed Ibrahim</span>
+                </h1>
+                <h3
+                    class="typing-text"
+                    data-aos="fade-right"
+                    data-aos-duration="1500"
+                    data-aos-delay="900"
+                >
+                    I'm a <span class="typewriter"></span>
+                </h3>
+
+                <p
+                    data-aos="fade-down"
+                    data-aos-duration="1500"
+                    data-aos-delay="1100"
+                >
+                    Passionate Front-End Developer crafting high-performance,
+                    responsive, and accessible web experiences using modern
+                    React ecosystem and clean code practices.
+                </p>
+                <div
+                    class="social-icons"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="1500"
+                >
+                    <a href="https://github.com/mohamed1232007" target="_blank"
+                        ><i class="fa-brands fa-github"></i
+                    ></a>
+                    <a
+                        href="https://www.linkedin.com/in/mohamed-ibrahem-201638378/"
+                        target="_blank"
+                        ><i class="fa-brands fa-linkedin-in"></i
+                    ></a>
+                    <a href="mailto:mohamedibraim1232007@gmail.com"
+                        ><i class="fa-solid fa-envelope"></i
+                    ></a>
+                    <a
+                        href="https://discord.com/channels/mohamed12327"
+                        target="_blank"
+                        ><i class="fa-brands fa-discord"></i
+                    ></a>
+                </div>
+
+                <a onclick="startDownload()" class="btn">View My CV</a>
+            </div>
+        </section>
+
+        <section class="Skills" id="skills">
+            <div class="title" data-aos="fade-up" data-aos-duration="1500">
+                <span>My Skills</span>
+            </div>
+
+            <div class="skills-details" data-aos="fade-left"
+                            data-aos-duration="1500"
+                            data-aos-delay="200">
+                <div class="text">
+                    <h3 class="topic">Tech Stack & Development Tools</h3>
+                    <p>
+                        I specialize in transforming complex visual designs into
+                        interactive, fully responsive web applications,
+                        optimizing performance, and ensuring seamless
+                        cross-browser compatibility.
+                    </p>
+
+                    <div class="experience">
+                        <div class="num">4+</div>
+                        <div class="exp">
+                            Production-Ready<br />
+                            <span>Web Apps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="skill-boxes"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="400"
+                >
+                    <div class="boxes">
+                        <i class="fab fa-react"></i>
+                        <div class="box-info">
+                            <span class="topic">React.js</span>
+                            <span class="level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="boxes">
+                        <i class="fab fa-js-square"></i>
+                        <div class="box-info">
+                            <span class="topic">JavaScript / TypeScript</span>
+                            <span class="level">ES6+ / Async</span>
+                        </div>
+                    </div>
+
+                    <div class="boxes">
+                        <i class="fab fa-html5"></i>
+                        <div class="box-info">
+                            <span class="topic">HTML5 / CSS3</span>
+                            <span class="level">Expert</span>
+                        </div>
+                    </div>
+
+                    <div class="boxes">
+                        <i class="fab fa-css3-alt"></i>
+                        <div class="box-info">
+                            <span class="topic">Tailwind CSS</span>
+                            <span class="level">Responsive UI</span>
+                        </div>
+                    </div>
+
+                    <div class="boxes">
+                        <i class="fab fa-git-alt"></i>
+                        <div class="box-info">
+                            <span class="topic">Git & GitHub</span>
+                            <span class="level">Version Control</span>
+                        </div>
+                    </div>
+
+                    <div class="boxes">
+                        <i class="fas fa-code-branch"></i>
+                        <div class="box-info">
+                            <span class="topic">REST APIs / JSON</span>
+                            <span class="level">Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="title" data-aos="fade-up" data-aos-duration="1200">
+                <span>My Projects</span>
+            </div>
+            <div class="projects-container">
+                <div
+                    class="project-card"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="200"
+                >
+                    <div class="project-info">
+                        <h3>Advanced E-Commerce Platform</h3>
+                        <div class="tech-tags">
+                            <span>React 19</span> <span>TypeScript</span>
+                            <span>Vite</span> <span>AWS</span>
+                            <span>Vercel</span>
+                        </div>
+                        <p>
+                            Comprehensive e-commerce application engineered with
+                            React 19 and TypeScript for compile-time type-safety
+                            and bug prevention. Integrated dynamic product
+                            fetching and hosted on AWS.
+                        </p>
+                        <div class="project-links">
+                            <a
+                                href="https://ecommerce-project-virid-zeta.vercel.app/"
+                                target="_blank"
+                                class="btn-sm"
+                                ><i
+                                    class="fa-solid fa-arrow-up-right-from-square"
+                                ></i>
+                                Live Demo</a
+                            >
+                            <a
+                                href="https://github.com/mohamed1232007/ecommerce-project"
+                                target="_blank"
+                                class="btn-sm outline"
+                                ><i class="fa-brands fa-github"></i> Source
+                                Code</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="project-card"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="400"
+                >
+                    <div class="project-info">
+                        <h3>Store-Tech E-Commerce Platform</h3>
+                        <div class="tech-tags">
+                            <span>Vanilla JS</span> <span>JSON</span>
+                            <span>LocalStorage</span> <span>CSS3</span>
+                        </div>
+                        <p>
+                            Fully responsive tech-products online store.
+                            Features dynamic data fetching and parsing from
+                            local <strong>JSON files</strong> to mimic real
+                            APIs, with cart persistence via LocalStorage.
+                        </p>
+                        <div class="project-links">
+                            <a
+                                href="https://mohamed1232007.github.io/store-tech/"
+                                target="_blank"
+                                class="btn-sm"
+                                ><i
+                                    class="fa-solid fa-arrow-up-right-from-square"
+                                ></i>
+                                Live Demo</a
+                            >
+                            <a
+                                href="https://github.com/mohamed1232007/store-tech"
+                                target="_blank"
+                                class="btn-sm outline"
+                                ><i class="fa-brands fa-github"></i> Source
+                                Code</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="project-card"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="600"
+                >
+                    <div class="project-info">
+                        <h3>AI Chatbot Application</h3>
+                        <div class="tech-tags">
+                            <span>React.js</span> <span>Context API</span>
+                            <span>CSS</span>
+                        </div>
+                        <p>
+                            Interactive chatbot UI built using modular React
+                            components and state management. Features real-time
+                            message log updates, event handling, and modern UI
+                            responses.
+                        </p>
+                        <div class="project-links">
+                            <a
+                                href="https://chatbot-mo-1207.vercel.app/"
+                                target="_blank"
+                                class="btn-sm"
+                                ><i
+                                    class="fa-solid fa-arrow-up-right-from-square"
+                                ></i>
+                                Live Demo</a
+                            >
+                            <a
+                                href="https://github.com/mohamed1232007/chatbot"
+                                target="_blank"
+                                class="btn-sm outline"
+                                ><i class="fa-brands fa-github"></i> Source
+                                Code</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="project-card"
+                    data-aos="fade-up"
+                    data-aos-duration="1500"
+                    data-aos-delay="400"
+                >
+                    <div class="project-info">
+                        <h3>Customer Support System</h3>
+                        <div class="tech-tags">
+                            <span>JavaScript</span>
+                            <span>Firebase Firestore</span>
+                            <span>Firebase Hosting</span> <span>CSS</span>
+                        </div>
+                        <p>
+                            Real-time customer support platform featuring
+                            instant live chat, a ticketing system for
+                            complaints, and a protected Admin Dashboard for
+                            managing active sessions.
+                        </p>
+                        <div class="project-links">
+                            <a
+                                href="https://cs-system-8b279.web.app/"
+                                target="_blank"
+                                class="btn-sm"
+                            >
+                                <i
+                                    class="fa-solid fa-arrow-up-right-from-square"
+                                ></i>
+                                Live Demo
+                            </a>
+                            <a
+                                href="https://github.com/mohamed1232007/cs-system"
+                                target="_blank"
+                                class="btn-sm outline"
+                            >
+                                <i class="fa-brands fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="content">
+                <div class="title" data-aos="fade-up" data-aos-duration="1500">
+                    <span>About Me</span>
+                </div>
+                <div class="about-details">
+                    <div
+                        class="left"
+                        data-aos="fade-right"
+                        data-aos-duration="1500"
+                        data-aos-delay="200"
+                    >
+                        <img
+                            src="./img/a7860cbbf06f03f750d6d14f3825946b.jpg"
+                            alt="img-portfolio"
+                        />
+                    </div>
+
+                    <div class="right">
+                        <div
+                            class="topic"
+                            data-aos="fade-left"
+                            data-aos-duration="1500"
+                            data-aos-delay="200"
+                        >
+                            Front-End Developer
+                        </div>
+                        <p
+                            data-aos="fade-down"
+                            data-aos-duration="1500"
+                            data-aos-delay="300"
+                        >
+                            I am a detail-oriented Front-End Developer dedicated
+                            to writing scalable and maintainable code. Focused
+                            on crafting dynamic interfaces with React, managing
+                            complex state, and continuously integrating modern
+                            web APIs.
+                        </p>
+                    </div>
+
+                    <div
+                        class="button"
+                        data-aos="zoom-in-right"
+                        data-aos-duration="1500"
+                        data-aos-delay="400"
+                    >
+                        <button type="button" onclick="startDownload()">
+                            View My CV
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="title" data-aos="fade-up" data-aos-duration="1500">
+                <span>Contact Me</span>
+            </div>
+            <div class="text">
+                <div
+                    class="topic"
+                    data-aos="fade-right"
+                    data-aos-duration="1500"
+                    data-aos-delay="200"
+                >
+                    Let's Build Something Great Together!
+                </div>
+                <p>Open for junior front-end developer roles, freelance opportunities, and technical collaborations.</p>
+                <div
+                    class="button"
+                    data-aos="zoom-in"
+                    data-aos-duration="1500"
+                    data-aos-delay="400"
+                >
+                    <a href="mailto:mohamedibraim1232007@gmail.com" class="btn"
+                        >Let's Chat</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="text">
+                <span>&copy; 2026 Mohamed Ibrahim. All rights reserved.</span>
+            </div>
+            <div class="footer-icon">
+                <a href="https://github.com/mohamed1232007" target="_blank"
+                    ><i class="fa-brands fa-github"></i
+                ></a>
+                <a
+                    href="https://www.linkedin.com/in/mohamed-ibrahim-201638378"
+                    target="_blank"
+                    ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                    href="https://discord.com/channels/mohamed12327"
+                    target="_blank"
+                    ><i class="fa-brands fa-discord"></i
+                ></a>
+                <a
+                    href="https://www.linkedin.com/in/mohamed-ibrahem-201638378/"
+                    target="_blank"
+                    ><i class="fa-brands fa-instagram"></i
+                ></a>
+            </div>
+        </footer>
+
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+            AOS.init({ offset: 0 });
+        </script>
+        <script src="./script.js"></script>
+    </body>
+</html>
